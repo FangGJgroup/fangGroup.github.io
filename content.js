@@ -7,10 +7,10 @@ window.SITE_DATA = {
     "founded": "2023",
     "projects": "团队成员承担国家自然科学基金及省自然科学基金等项目。具体项目经历见教师介绍；官网未公开完整项目编号和清单。",
     "recruit": "方国家教授拟招收博士生、硕士生。",
-    "email": "xzhu@wtu.edu.cn",
-    "address": "中国湖北省武汉市江夏区阳光大道1号，邮编430200。",
+    "email": "gjfang@wtu.edu.cn",
+    "address": "中国湖北省武汉市江夏区阳光大道1号，邮编430200。学院电话：027-59367409。",
     "footer": "先进能源与未来显示技术中心 · 武汉纺织大学电子与电气工程学院",
-    "collegeEmail": ""
+    "collegeEmail": "dzdqxy@wtu.edu.cn"
   },
   "research": [
     {
@@ -94,7 +94,7 @@ window.SITE_DATA = {
   "students": [
     {
       "title": "博士后",
-      "description": "2人"
+      "description": "2人（官网未列姓名）"
     },
     {
       "title": "博士研究生",
