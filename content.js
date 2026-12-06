@@ -92,6 +92,10 @@ window.SITE_DATA = {
   ],
   "students": [
     {
+      "title": "博士后",
+      "description": "2人"
+    },
+    {
       "title": "博士研究生",
       "description": "2026级：李昱森；2025级：沈鹏"
     },
@@ -119,7 +123,7 @@ window.SITE_DATA = {
       "title": "Thermally Independent Interfacial Reconstruction for Phase-Pure n = 1 2D Perovskites With Mixed-Orientation Surface Architecture",
       "authors": "Kun Dai, Haibing Wang, et al.",
       "citation": "38(49), e74247",
-      "doi": ""
+      "doi": "10.1002/adma.74247"
     },
     {
       "year": "2026",
@@ -127,7 +131,7 @@ window.SITE_DATA = {
       "title": "Charge-Carrier Behavior and Molecular Interface Engineering in Perovskite Light-Emitting Diodes",
       "authors": "Xiaojuan Cao, Yao Chen, et al.",
       "citation": "15, 105（官网著录，待核实）",
-      "doi": ""
+      "doi": "10.1007/s40820-026-02348-9"
     },
     {
       "year": "2026",
@@ -135,7 +139,7 @@ window.SITE_DATA = {
       "title": "Interference Crystallization Rebalances Facet Competition for Efficient and Stable Perovskite Solar Cells",
       "authors": "Wenna Huang, Haibing Wang, et al.",
       "citation": "38(37), e73539",
-      "doi": ""
+      "doi": "10.1002/adma.73539"
     },
     {
       "year": "2026",
@@ -143,7 +147,7 @@ window.SITE_DATA = {
       "title": "Room temperature buried molecular engineering boosts the photovoltaic performance of wide-bandgap and all-perovskite tandems",
       "authors": "Shaopeng Liao, Guang Li, et al.",
       "citation": "19(9), 2938–2948",
-      "doi": ""
+      "doi": "10.1039/D6EE00301J"
     },
     {
       "year": "2026",
@@ -151,7 +155,7 @@ window.SITE_DATA = {
       "title": "Multidentate Molecular Suturing at Dual Interfaces Enables Highly Efficient Perovskite Light-Emitting Diodes",
       "authors": "Xiaojuan Cao, Xuan Wang, et al.",
       "citation": "65(16), e21031",
-      "doi": ""
+      "doi": "10.1002/ange.202521031"
     },
     {
       "year": "2026",
@@ -159,7 +163,7 @@ window.SITE_DATA = {
       "title": "Competitive-binding buried interlayer for year-round reproducible perovskite solar cells",
       "authors": "Yansong Ge, Weiwei Meng, et al.",
       "citation": "12(6), eaea7629",
-      "doi": ""
+      "doi": "10.1126/sciadv.aea7629"
     },
     {
       "year": "2025",
@@ -167,7 +171,7 @@ window.SITE_DATA = {
       "title": "Reconstruction of the Buried Interface of Triple-Halide Wide-Bandgap Perovskite for All-Perovskite Tandems",
       "authors": "Chen Wang, Guang Li, et al.",
       "citation": "37(27), 202502450",
-      "doi": ""
+      "doi": "10.1002/adma.202502450"
     },
     {
       "year": "2025",
@@ -175,7 +179,7 @@ window.SITE_DATA = {
       "title": "Yttrium oxide engineered substrate enables improved durability for perovskite solar cells",
       "authors": "Haibing Wang, Yansong Ge, et al.",
       "citation": "16, 9508",
-      "doi": ""
+      "doi": "10.1038/s41467-025-64548-y"
     },
     {
       "year": "2025",
@@ -183,7 +187,7 @@ window.SITE_DATA = {
       "title": "Hydrogen-Bond-Mediated Crystallization Kinetics Engineering for Efficient Blue Perovskite Light-Emitting Diodes",
       "authors": "Huimin Yang, Zhiqiu Yu, et al.",
       "citation": "12(9), 5189–5197",
-      "doi": ""
+      "doi": "10.1021/acsphotonics.5c01324"
     },
     {
       "year": "2025",
@@ -191,7 +195,7 @@ window.SITE_DATA = {
       "title": "A facile synthesis of N-doped carbon encapsulated multimetallic carbonitride as a robust electrocatalyst for oxygen evolution reaction",
       "authors": "Xiaojuan Cao, Haozhou Feng, et al.",
       "citation": "679, 703–709",
-      "doi": ""
+      "doi": "10.1016/j.jcis.2024.10.120"
     },
     {
       "year": "2025",
@@ -199,7 +203,7 @@ window.SITE_DATA = {
       "title": "Tin–lead perovskite solar cells featuring buffer layer structures: a combined theoretical and experimental study",
       "authors": "Zichao Xu, Ao Chen, et al.",
       "citation": "13, 23840–23848",
-      "doi": ""
+      "doi": "10.1039/D5TC03297K"
     },
     {
       "year": "2024",
@@ -207,7 +211,8 @@ window.SITE_DATA = {
       "title": "Tail states suppression via surface-modification of wide-bandgap perovskites for high-efficiency all-perovskite photovoltaic tandems",
       "authors": "Xuzhi Hu, Fang Yao, et al.",
       "citation": "489, 151379",
-      "doi": ""
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1385894724028663"
     },
     {
       "year": "2025",
@@ -215,7 +220,7 @@ window.SITE_DATA = {
       "title": "Suppressing wide-angle light loss and non-radiative recombination for efficient perovskite solar cells",
       "authors": "Yansong Ge, Likai Zheng, et al.",
       "citation": "19, 170–177",
-      "doi": ""
+      "doi": "10.1038/s41566-024-01570-4"
     },
     {
       "year": "2025",
@@ -223,7 +228,7 @@ window.SITE_DATA = {
       "title": "Stress Relaxation for Lead Iodide Nucleation in Efficient Perovskite Solar Cells",
       "authors": "Zhimiao Zheng, Yansong Ge, et al.",
       "citation": "2412304",
-      "doi": ""
+      "doi": "10.1002/adma.202412304"
     },
     {
       "year": "2024",
@@ -231,7 +236,7 @@ window.SITE_DATA = {
       "title": "Tailoring perovskite surface potential and chelation advanced efficient solar cells",
       "authors": "Wenlong Shao, Haibing Wang, et al.",
       "citation": "2310080",
-      "doi": ""
+      "doi": "10.1002/adma.202310080"
     },
     {
       "year": "2024",
@@ -239,7 +244,7 @@ window.SITE_DATA = {
       "title": "2D Perovskite Single-Crystalline Photodetector with Large Linear Dynamic Range for UV Weak-Light Imaging",
       "authors": "Kailian Dong, Hai Zhou, et al.",
       "citation": "2306941",
-      "doi": ""
+      "doi": "10.1002/adfm.202306941"
     },
     {
       "year": "2024",
@@ -247,7 +252,7 @@ window.SITE_DATA = {
       "title": "Micro/Nano Perovskite Materials for Advanced X-ray Detection and Imaging",
       "authors": "Fang Yao, Kailian Dong, Weijun Ke, Guojia Fang",
       "citation": "18, 6095",
-      "doi": ""
+      "doi": "10.1021/acsnano.3c10116"
     },
     {
       "year": "2024",
@@ -271,7 +276,7 @@ window.SITE_DATA = {
       "title": "Aspartate all-in-one doping strategy enables efficient all-perovskite tandems",
       "authors": "Shun Zhou, Shiqiang Fu, et al.",
       "citation": "624, 69",
-      "doi": ""
+      "doi": "10.1038/s41586-023-06707-z"
     },
     {
       "year": "2023",
