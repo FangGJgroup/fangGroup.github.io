@@ -3,14 +3,13 @@ window.SITE_DATA = {
     "name": "先进能源与未来显示技术中心",
     "english": "WUHAN TEXTILE UNIVERSITY · AEFDT",
     "headline": "探索半导体新材料\n连接能源与未来显示",
-    "intro": "武汉纺织大学 · 电子与电气工程学院\n中心成立于2023年，由方国家教授领衔，开展新型半导体材料、器件及应用研究，推动能源与显示技术融合发展。",
+    "intro": "先进能源与未来显示技术中心聚焦新型半导体光电材料、器件与智能表征，面向薄膜太阳能电池、发光与显示、光电探测与成像开展交叉研究。 Advanced Energy and Future Display Technology Center explores materials, devices and AI-enabled characterization for energy conversion, light emission and smart sensing.",
     "founded": "2023",
-    "projects": "团队成员承担国家自然科学基金及省自然科学基金等项目。具体项目经历见教师介绍；官网未公开完整项目编号和清单。",
-    "recruit": "方国家教授拟招收博士生、硕士生。",
-    "email": "gjfang@wtu.edu.cn",
-    "address": "中国湖北省武汉市江夏区阳光大道1号，邮编430200。学院电话：027-59367409。",
-    "footer": "先进能源与未来显示技术中心 · 武汉纺织大学电子与电气工程学院",
-    "collegeEmail": "dzdqxy@wtu.edu.cn"
+    "projects": "团队成员主持或参与国家自然科学基金、省部级及校企合作项目多项，研究方向覆盖太阳能电池、发光显示与光电探测。",
+    "recruit": "中心常年招收微电子、物理、材料相关专业的研究生。欢迎乐观、勤奋和富有激情的同学加入。",
+    "email": "xzhu@wtu.edu.cn",
+    "address": "中国湖北省武汉市江夏区阳光大道1号，邮编430200。",
+    "footer": "先进能源与未来显示技术中心"
   },
   "research": [
     {
@@ -92,10 +91,6 @@ window.SITE_DATA = {
     }
   ],
   "students": [
-    {
-      "title": "博士后",
-      "description": "2人（官网未列姓名）"
-    },
     {
       "title": "博士研究生",
       "description": "2026级：李昱森；2025级：沈鹏"
